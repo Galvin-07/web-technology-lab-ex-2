@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Resume / CV Registration</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#f0f8ff;
+            margin:20px;
+        }
+
+        form{
+            width:450px;
+            background:white;
+            padding:20px;
+            border-radius:8px;
+            box-shadow:0 0 8px gray;
+        }
+
+        input,select,textarea{
+            width:100%;
+            padding:8px;
+            margin-top:5px;
+            margin-bottom:15px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            width:120px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h2>Online Resume / CV Registration Form</h2>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email</label>
+<input type="email" placeholder="example@gmail.com" required>
+
+<label>Password</label>
+<input type="password"
+pattern=".{8,}"
+placeholder="Minimum 8 characters"
+required>
+
+<label>Age</label>
+<input type="number" min="18" max="60" required>
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Gender</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+<br><br>
+
+<label>Skills</label><br>
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+<input type="checkbox"> Python
+<br><br>
+
+<label>Qualification</label>
+<select required>
+    <option value="">Select</option>
+    <option>B.E / B.Tech</option>
+    <option>M.E / M.Tech</option>
+    <option>MCA</option>
+    <option>B.Sc</option>
+</select>
+
+<label>Career Objective</label>
+<textarea rows="4" placeholder="Write your objective"></textarea>
+
+<label>Favorite Theme Color</label>
+<input type="color">
+
+<label>Upload Resume</label>
+<input type="file">
+
+<label>Programming Skill Level</label>
+<input type="range" min="0" max="100">
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
